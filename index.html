@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transcript Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="flex justify-between items-center p-4 bg-blue-600 text-white">
+    <h1 class="text-xl font-bold">Transcript Website</h1>
+    <nav id="navbar" class="hidden md:flex space-x-6">
+      <a href="#home" class="hover:text-gray-200">Home</a>
+      <a href="#pricing" class="hover:text-gray-200">Pricing</a>
+      <a href="#about" class="hover:text-gray-200">About</a>
+      <a href="#contact" class="hover:text-gray-200">Contact</a>
+      <a href="#contact" class="hover:text-gray-200">Login</a>
+    </nav>
+    <!-- Hamburger -->
+    <div id="hamburger" class="md:hidden cursor-pointer">
+      <div class="w-6 h-0.5 bg-white mb-1 transition-all duration-300"></div>
+      <div class="w-6 h-0.5 bg-white mb-1 transition-all duration-300"></div>
+      <div class="w-6 h-0.5 bg-white transition-all duration-300"></div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden flex-col bg-blue-600 text-white space-y-4 p-4 md:hidden">
+    <a href="#home">Home</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact">Login</a>
+  </div>
+
+  <!-- Homepage Section -->
+  <section id="home" class="text-center py-16 bg-white">
+    <h2 class="text-3xl font-bold mb-4">Generate accurate transcripts</h2>
+    <p class="text-lg mb-6">Upload your audio or video files and get instant transcripts.</p>
+    <div class="flex flex-col items-center space-y-4">
+      <input type="file" class="border p-2 rounded" />
+      <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition duration-300">
+        Generate Transcript
+      </button>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-16 px-6 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-10">Pricing</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      
+      <!-- Free Plan -->
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transform transition duration-300 hover:scale-105 hover:shadow-xl">
+        <h3 class="text-xl font-bold mb-2">Free</h3>
+        <p class="text-2xl font-bold mb-4">$0/month</p>
+        <ul class="mb-6 space-y-2 text-gray-600">
+          <li>Up to 2 hours transcription</li>
+          <li>Basic editing tools</li>
+          <li>Limited export formats</li>
+        </ul>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition duration-300">
+          Get Started
+        </button>
+      </div>
+
+      <!-- Pro Plan -->
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transform transition duration-300 hover:scale-105 hover:shadow-xl border-2 border-blue-600">
+        <h3 class="text-xl font-bold mb-2">Pro</h3>
+        <p class="text-2xl font-bold mb-4">$25/month</p>
+        <ul class="mb-6 space-y-2 text-gray-600">
+          <li>Up to 20 hours transcription</li>
+          <li>Advanced editing tools</li>
+          <li>Multiple export formats</li>
+        </ul>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition duration-300">
+          Choose Plan
+        </button>
+      </div>
+
+      <!-- Enterprise Plan -->
+      <div class="bg-white shadow-lg rounded-lg p-6 text-center transform transition duration-300 hover:scale-105 hover:shadow-xl">
+        <h3 class="text-xl font-bold mb-2">Enterprise</h3>
+        <p class="text-2xl font-bold mb-4">Custom</p>
+        <ul class="mb-6 space-y-2 text-gray-600">
+          <li>Unlimited transcription</li>
+          <li>Premium support</li>
+          <li>Customized solutions</li>
+        </ul>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition duration-300">
+          Contact Us
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 px-6 max-w-4xl mx-auto text-center bg-white">
+    <h2 class="text-3xl font-bold mb-6">About</h2>
+    <p class="text-lg text-gray-700 leading-relaxed">
+      Our mission is to provide accurate and efficient transcription services for all your audio and video content needs. 
+      We are dedicated to helping you save time and enhance your productivity. 
+      Our team is composed of experienced professionals passionate about delivering high-quality transcripts.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 px-6 max-w-2xl mx-auto bg-gray-100">
+    <h2 class="text-3xl font-bold mb-6 text-center">Contact</h2>
+    <form class="space-y-6 bg-white shadow-lg rounded-lg p-8">
+      <div>
+        <label for="name" class="block text-gray-700 font-semibold">Name</label>
+        <input type="text" id="name" class="w-full border rounded p-2 focus:ring-2 focus:ring-blue-500 transition duration-300" required>
+      </div>
+      <div>
+        <label for="email" class="block text-gray-700 font-semibold">Email</label>
+        <input type="email" id="email" class="w-full border rounded p-2 focus:ring-2 focus:ring-blue-500 transition duration-300" required>
+      </div>
+      <div>
+        <label for="message" class="block text-gray-700 font-semibold">Message</label>
+        <textarea id="message" rows="5" class="w-full border rounded p-2 focus:ring-2 focus:ring-blue-500 transition duration-300" required></textarea>
+      </div>
+      <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transform hover:scale-105 transition duration-300">
+        Submit
+      </button>
+    </form>
+  </section>
+
+  <!-- Map Section -->
+  <section class="py-16 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold mb-6 text-center">Find Us</h2>
+    <div class="rounded-lg overflow-hidden shadow-lg">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.123456789!2d5.247!3d13.061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x123456789abcdef!2sTranscript%20Website%20Office!5e0!3m2!1sen!2sng!4v1670000000000" 
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-600 text-white py-8 mt-10">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      
+      <!-- Company Info -->
+      <div>
+        <h3 class="font-bold mb-2">Transcript Website</h3>
+        <p class="text-sm">
+          Accurate and efficient transcription services for your audio and video needs.
+        </p>
+      </div>
+      
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-bold mb-2">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-gray-200">Home</a></li>
+          <li><a href="#pricing" class="hover:text-gray-200">Pricing</a></li>
+          <li><a href="#about" class="hover:text-gray-200">About</a></li>
+          <li><a href="#contact" class="hover:text-gray-200">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-bold mb-2">Contact Us</h3>
+        <p class="text-sm">Email: support@transcriptwebsite.com</p>
+        <p class="text-sm">Phone: +234 816 174 1439</p>
+        <p class="text-sm">Address: Sokoto, Nigeria</p>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="text-center mt-8 border-t border-blue-500 pt-4 text-sm">
+      © 2026 Transcript Website. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Script for Hamburger -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const lines = hamburger.querySelectorAll('div');
+      lines[0].classList.toggle('rotate-45');
+      lines[1].classList.toggle('opacity-0');
+      lines[2].classList.toggle('-rotate-45');
+    });
+  </script>
+</body>
+</html>
